@@ -1,0 +1,4 @@
+{
+  "TargetPath": "C:\\Program Files\\Dassault Systemes\\B428_Cloud\\win_b64\\code\\bin\\CATSTART.exe",
+  "TemplateArgs": "-Url=https://your-tenant-space.3dexperience.3ds.com:443/enovia -workbench {WORKBENCH} -MyAppsURL=https://your-tenant-compass.3dexperience.3ds.com:443/enovia/resources/AppsMngt -tenant=YOURTENANT -monoapp -RegistryUrl=https://your-region-registry.3dexperience.3ds.com -3DRegistryURL=https://your-region-registry.3dexperience.3ds.com"
+}
